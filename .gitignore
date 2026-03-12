@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Output data (user-specific, potentially large)
+data/
+output/
+*.html
+
+# IDE
+.vscode/
+.idea/
